@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-11-29T23:42:04.440Z",
+  "workspace": "C:\\Users\\Phase1\\NEXUS-portfolio-first-milestone\\nexus-app\\nexus-portfolio-preview",
+  "node": "v26.8.1",
+  "os": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "arch": "x64"
+  },
+  "fixtureRoot": "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi",
+  "checks": {
+    "liveUndo": {
+      "passed": true,
+      "counts": {
+        "scanned": 2,
+        "hashed": 2,
+        "skipped": 1,
+        "moves": 1,
+        "quarantines": 1,
+        "restored": 2
+      },
+      "before": {
+        "a.png": "44c9ec9850e7b15ee958faadca0b006364c776f36b038a4058829792859554c0",
+        "b.PNG": "44c9ec9850e7b15ee958faadca0b006364c776f36b038a4058829792859554c0",
+        "notes.txt": "a79fd74dcca4a3835f824aeda18ea57a3268e8554d94bf47b85150bf515b818a"
+      },
+      "afterExecution": {
+        "organized\\.nexus_undo\\quarantine\\1795995724394-2-a.png": "44c9ec9850e7b15ee958faadca0b006364c776f36b038a4058829792859554c0",
+        "organized\\.nexus_undo\\undo_1795995724395.json": "78c3ebd9ee347526885f4e831917af5142e3fb49471c68f96c16d0e40288c15f",
+        "organized\\PHOTOS\\b.PNG": "44c9ec9850e7b15ee958faadca0b006364c776f36b038a4058829792859554c0",
+        "source\\notes.txt": "a79fd74dcca4a3835f824aeda18ea57a3268e8554d94bf47b85150bf515b818a"
+      },
+      "afterUndo": {
+        "organized\\.nexus_undo\\undo_1795995724395.json": "78c3ebd9ee347526885f4e831917af5142e3fb49471c68f96c16d0e40288c15f",
+        "source\\a.png": "44c9ec9850e7b15ee958faadca0b006364c776f36b038a4058829792859554c0",
+        "source\\b.PNG": "44c9ec9850e7b15ee958faadca0b006364c776f36b038a4058829792859554c0",
+        "source\\notes.txt": "a79fd74dcca4a3835f824aeda18ea57a3268e8554d94bf47b85150bf515b818a"
+      },
+      "manifest": {
+        "timestamp": "2026-11-29T23:42:04.390Z",
+        "dryRun": false,
+        "moves": [
+          {
+            "src": "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\source\\b.PNG",
+            "dst": "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\organized\\PHOTOS\\b.PNG"
+          }
+        ],
+        "quarantined": [
+          {
+            "src": "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\source\\a.png",
+            "dst": "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\organized\\.nexus_undo\\quarantine\\1795995724394-2-a.png"
+          }
+        ],
+        "removedDirs": []
+      }
+    },
+    "scanDepth": {
+      "rootOnly": 1,
+      "rootPlusOneLevel": 2,
+      "deepestFileOmitted": true
+    },
+    "repeatedSource": {
+      "scanned": 4,
+      "quarantinePaths": [
+        "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\source\\b.PNG",
+        "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\source\\a.png",
+        "C:\\Users\\Phase1\\AppData\\Local\\Temp\\nexus-assessment-a0bcRi\\source\\a.png"
+      ],
+      "keeperAlsoQuarantined": true
+    },
+    "staleContent": {
+      "movedChangedBytesWithoutReanalysis": true
+    }
+  }
+}

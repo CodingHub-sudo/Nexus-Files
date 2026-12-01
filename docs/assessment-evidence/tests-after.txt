@@ -1,0 +1,44 @@
+
+> nexus-file-organizer@2.0.0 test
+> tsx --test src/engine/migrationDecisions.test.ts src/engine/executionRequest.test.ts
+
+▶ execution confirmation boundary
+  ✔ declining live confirmation never invokes filesystem execution (1.0574ms)
+  ✔ approved execution returns its recovery manifest (0.1465ms)
+  ✔ dry run bypasses live confirmation and returns an empty manifest (0.1041ms)
+  ✔ preserves real execution failures as errors (0.3709ms)
+✔ execution confirmation boundary (2.5453ms)
+▶ parseExtensionList
+  ✔ accepts several types in one field (1.1414ms)
+  ✔ keeps a catch-all star (0.1208ms)
+✔ parseExtensionList (2.0275ms)
+▶ resolvePlacement
+  ✔ follows extension rules when no decision names a type (0.2695ms)
+  ✔ groups every listed type into one folder and destination (0.2037ms)
+  ✔ moves with a blank folder through the category map (0.317ms)
+  ✔ lets the first matching decision win (0.2419ms)
+  ✔ leaves unmatched files only after a real decision exists (0.1919ms)
+✔ resolvePlacement (1.6481ms)
+▶ analyzeWorkspace decisions
+  ✔ moves, groups, and excludes across more than one type (36.0111ms)
+  ✔ does not quarantine a type that was excluded (2.2472ms)
+✔ analyzeWorkspace decisions (42.0904ms)
+▶ strict processing scope
+  ✔ only hashes and plans exact extensions, counts skipped files, and suppresses cleanup (10.7854ms)
+  ✔ filters category scope using the extension-category map before file checks (3.1537ms)
+  ✔ only plans truly empty folders for cleanup, preserving OS metadata files (7.6149ms)
+✔ strict processing scope (25.0834ms)
+▶ unreadable files are report-only
+  ✔ never quarantines files listed as unreadable during live execution (3.9754ms)
+✔ unreadable files are report-only (4.1982ms)
+▶ execute progress
+  ✔ reports every step and leaves the disk alone on a dry run (3.8901ms)
+✔ execute progress (4.1108ms)
+ℹ tests 18
+ℹ suites 7
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 274.2961

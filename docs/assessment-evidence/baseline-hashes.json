@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-11-29T23:42:31.8859797Z",
+  "workspace": "C:\\Users\\Phase1\\NEXUS-portfolio-first-milestone\\nexus-app\\nexus-portfolio-preview",
+  "revision": null,
+  "files": [
+    {
+      "path": "package.json",
+      "sha256": "506DA5B0CB843279A1E557460544A015BE375B68589A9A536B9CCB27D3747C09"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "D0AB886277A959A74F51BC785EBBFD2C65D6CE5E7DFA0714255462CF72856664"
+    },
+    {
+      "path": "electron/main.ts",
+      "sha256": "E2DD7FC628C6762EC708AE3EDEFF431979044C5054566DB6126EDFA7287907D9"
+    },
+    {
+      "path": "electron/preload.ts",
+      "sha256": "DB3F3BBCE1136C0E6C915C9A9C602D3D9A533C2190914FFE4E039300B1958D9A"
+    },
+    {
+      "path": "src/engine/organizerEngine.ts",
+      "sha256": "C48EC2C3EEAEB7A6C7F1C19AACB95F2F021CC7785798DAE24E40AD9B15FE8293"
+    },
+    {
+      "path": "src/engine/migrationDecisions.ts",
+      "sha256": "56D302EF8489FCE5494A8997AF4966944B66FE211FAC1FA5945E5BA9CB86EA83"
+    },
+    {
+      "path": "src/engine/migrationDecisions.test.ts",
+      "sha256": "A282A6C20738A9E2C55E93E11E36545FA819F67A317AF3CBFE303CBE1BBA9D1B"
+    },
+    {
+      "path": "src/components/NexusOrganizer.tsx",
+      "sha256": "957FBB5E3CDEE794D2755BDF12B19FBF44F08AC6AB81EA02334D7A21178D7053"
+    },
+    {
+      "path": "src/types.ts",
+      "sha256": "3D28A87CB5357DB1D2D81C3C799F704FF37F7F2AA519AA32154F0A0B9E4E62BE"
+    },
+    {
+      "path": "README.md",
+      "sha256": "59DD4076F54AB07336AE77187400E3F9847BC37F9E370A6E1D826718D1D8E995"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "53F20D634FB56E671327EA8B3D23077A161350B9126C099AC84039445438450E"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "3DBBDE6E820D93D3BC05D0C54DE9ABA50D39B9E7FB6B736713A60A2EDF5A17AF"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "sha256": "3A3570B4FC3DA62EC2ACBAF3422766C23428DF7641741F28B4E9798A681D3BE0"
+    }
+  ]
+}
